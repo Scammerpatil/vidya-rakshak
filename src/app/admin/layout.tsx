@@ -7,6 +7,7 @@ import { AuthProvider, useAuth } from "@/context/AuthContext";
 import { useEffect } from "react";
 import axios from "axios";
 import Loading from "@/components/Loading";
+import Footer from "./Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -52,6 +53,7 @@ const Component = ({ children }: { children: React.ReactNode }) => {
             <Navbar>
               <div className="h-[calc(100vh-5rem)] overflow-y-auto">
                 {children}
+                <Footer />
               </div>
             </Navbar>
             <Toaster />

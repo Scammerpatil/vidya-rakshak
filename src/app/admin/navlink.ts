@@ -8,18 +8,8 @@ export type NavLink = {
 
 export const NAVLINKS: NavLink[] = [
   {
-    title: "Admissions",
-    href: "#",
-    children: [
-      {
-        title: "Add Student",
-        href: "/admin/admissions/add-student",
-      },
-      {
-        title: "Add Faculty",
-        href: "/admin/admissions/add-faculty",
-      },
-    ],
+    title: "Manage Students",
+    href: "/admin/manage-students",
   },
   {
     title: "Exam Department",
